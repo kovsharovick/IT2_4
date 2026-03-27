@@ -16,18 +16,9 @@ FileSystemApp — WPF приложение с архитектурой MVVM, м�
 - Вычисляемое свойство `Path` для отображения пути элемента.
 
 ## Структура проекта
-FileSystemApp/
-├─ Models/
-│ ├─ FileSystemElement.cs
-│ ├─ Folder.cs
-│ └─ File.cs
-├─ ViewModels/
-│ ├─ BaseViewModel.cs
-│ ├─ MainViewModel.cs
-│ └─ RelayCommand.cs
-├─ MainWindow.xaml
-├─ MainWindow.xaml.cs
-├─ App.xaml
-├─ App.xaml.cs
-└─ README.md
+MVVM:
+
+* Models
+* ViewModels
+* Views
 
